@@ -1,0 +1,334 @@
+<!DOCTYPE html><html lang="zh-CN"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>文化活动与讲座预约 — 上海浦东图书馆</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6b2474e15da1e582===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#072457',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#233B6E',
+        'on-primary-container': '#D9E2FF',
+        'secondary': '#7D5709',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFEED9',
+        'on-secondary-container': '#5F4100',
+        'accent': '#B5893B',
+        'tertiary': '#3C2000',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFDCBE',
+        'on-tertiary-container': '#4A2800',
+        'success': '#1E6B52',
+        'on-success': '#FFFFFF',
+        'success-container': '#D6F2E7',
+        'on-success-container': '#0E4231',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#FAF8FE',
+        'on-background': '#1A1B1F',
+        'surface': '#FAF8FE',
+        'surface-dim': '#DBD9DE',
+        'surface-bright': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F4F3F8',
+        'surface-container': '#EFEDF2',
+        'surface-container-high': '#E9E7EC',
+        'surface-container-highest': '#E3E2E7',
+        'on-surface': '#1A1B1F',
+        'surface-variant': '#E1E2ED',
+        'on-surface-variant': '#44464F',
+        'outline': '#757780',
+        'outline-variant': '#C5C6D1',
+        'inverse-surface': '#2F3034',
+        'inverse-on-surface': '#F2F0F5',
+        'inverse-primary': '#B0C6FF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '40px',
+      },
+      fontFamily: {
+        'display': ['"Noto Serif SC"', 'sans-serif'],
+        'headline': ['"Noto Serif SC"', 'sans-serif'],
+        'title': ['"Noto Sans SC"', 'sans-serif'],
+        'body': ['"Noto Sans SC"', 'sans-serif'],
+        'label': ['"Noto Sans SC"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;family=Noto+Sans+SC:wght@400;500;600&amp;family=Noto+Serif+SC:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- 顶部开馆状态条 -->
+    <div class="bg-surface-container-low border-b border-outline-variant">
+      <div class="max-w-[1200px] mx-auto px-page-margin py-2 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-2.5">
+          <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="今日开馆中" class="inline-block w-2.5 h-2.5 rounded-full bg-success"></span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface tabular-nums">今日开馆 09:00–20:00（周二至周日）</span>
+          <span class="text-outline-variant" aria-hidden="true">|</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">浦东新区前程路88号</span>
+        </div>
+        <div class="flex items-center gap-6">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant tabular-nums">当前在馆人数 <strong class="text-primary font-mono text-mono-md">1,842</strong> / 3,200</span>
+          <a href="../spaces/Spaces.html#guide" data-design-text-token="label-md" class="font-label text-label-md text-primary hover:underline">入馆须知与办证</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 主导航栏 -->
+    <header class="bg-surface-container-lowest border-b border-outline-variant sticky top-0 z-30">
+      <div class="max-w-[1200px] mx-auto px-page-margin h-20 flex items-center justify-between gap-8">
+        <a href="../home/Home.html" class="flex items-center gap-3 shrink-0">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect x="2" y="4" width="28" height="24" rx="2" stroke="#072457" stroke-width="2"></rect>
+            <line x1="10" y1="4" x2="10" y2="28" stroke="#072457" stroke-width="1.5"></line>
+            <line x1="22" y1="4" x2="22" y2="28" stroke="#072457" stroke-width="1.5"></line>
+            <path d="M13 22L16 12L19 22" stroke="#B5893B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-primary tracking-tight">上海浦东图书馆</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">浦东新区公共文化中心</span>
+          </div>
+        </a>
+
+        <nav aria-label="主导航" class="flex items-center gap-8 h-full">
+          <a href="../home/Home.html" data-design-text-token="label-lg" class="font-label text-label-lg h-full inline-flex items-center border-b-2 border-transparent text-on-surface-variant hover:text-primary transition-colors duration-state-change">首页</a>
+          <a href="../catalog-search/CatalogSearch.html" data-design-text-token="label-lg" class="font-label text-label-lg h-full inline-flex items-center border-b-2 border-transparent text-on-surface-variant hover:text-primary transition-colors duration-state-change">馆藏与数字资源</a>
+          <a href="../events/Events.html" aria-current="page" data-design-text-token="label-lg" class="font-label text-label-lg h-full inline-flex items-center border-b-2 border-primary text-primary">活动与讲座</a>
+          <a href="../spaces/Spaces.html" data-design-text-token="label-lg" class="font-label text-label-lg h-full inline-flex items-center border-b-2 border-transparent text-on-surface-variant hover:text-primary transition-colors duration-state-change">空间与分馆</a>
+          <a href="../reader-center/ReaderCenter.html" data-design-text-token="label-lg" class="font-label text-label-lg h-full inline-flex items-center border-b-2 border-transparent text-on-surface-variant hover:text-primary transition-colors duration-state-change">读者中心</a>
+        </nav>
+
+        <div class="flex items-center gap-3 shrink-0">
+          <a href="../reader-center/ReaderCenter.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-surface-container-lowest text-primary border border-outline-variant hover:bg-surface-container-low transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">qr_code_2</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">电子读者证</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- 焦点活动横幅 -->
+      <section class="bg-surface-container-low border-b border-outline-variant py-10">
+        <div class="max-w-[1200px] mx-auto px-page-margin flex flex-col gap-6">
+          <div class="flex flex-col gap-1">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-secondary">十二月品牌文化活动季</span>
+            <h1 data-design-text-token="display-md" class="font-display text-display-md text-on-surface">文化讲座、艺术展览与阅读工坊</h1>
+          </div>
+
+          <article class="bg-surface-container-lowest border border-outline-variant rounded-md overflow-hidden grid grid-cols-12">
+            <div class="col-span-6">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBoxVvEyylRVedMR3mszRsXXwM5W6brSVzJVabogYIrKfOZ7fmH8Z_AEmr50qRB7-xC70vPjMhAe-Y0T8YIscTCXqAl7clWnJq6JZfgP0D0QGM59sKNQq02LpUIIMmli9M6ufNKaay1c4OBzFnM0ozr95tQW0sQcU8bthaBmE5badYOgYB_q0htnaZL7WYwnNCqGbo3PjwUwk9dAi81Z2dLWO-OHdyHjmO-Vzl-gXPHHZmUwqP5hawLwBXBMw" alt="浦东文化讲坛主视觉现场" class="w-full h-80 object-cover" data-stitch-original-src="370e23e68cbea574===../../images/event_lecture_hall.jpg">
+            </div>
+            <div class="col-span-6 p-8 flex flex-col justify-between gap-6">
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center gap-3">
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md">重点推荐讲坛</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant tabular-nums">2026年12月12日（周六）14:00–16:00</span>
+                </div>
+                <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">江南刻书与海派藏书楼的百年流变</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  从明清江南私家藏书楼到近现代上海公共图书馆的诞生，特邀复旦大学古籍整理研究所陈思远教授结合馆藏善本影像，讲述一页纸墨背后的城市文脉。
+                </p>
+                <p data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">地点：前程路总馆 1层 一号报告厅</p>
+              </div>
+              <div class="flex items-center justify-between border-t border-outline-variant pt-4">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-success tabular-nums">剩余可约 18 席（限200人）</span>
+                <button type="button" class="book-event-btn inline-flex items-center justify-center px-5 py-2.5 rounded bg-primary text-on-primary hover:bg-primary-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">立即预约席位</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 分类筛选与活动列表 -->
+      <section class="py-10 bg-surface">
+        <div class="max-w-[1200px] mx-auto px-page-margin flex flex-col gap-8">
+          <div class="flex items-center justify-between border-b border-outline-variant pb-4">
+            <div role="tablist" aria-label="活动分类" class="flex items-center gap-4">
+              <button role="tab" aria-selected="true" class="event-filter-tab px-4 py-2 rounded-full bg-primary text-on-primary font-label text-label-lg">全部活动</button>
+              <button role="tab" aria-selected="false" class="event-filter-tab px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant hover:text-primary font-label text-label-lg">名家讲坛</button>
+              <button role="tab" aria-selected="false" class="event-filter-tab px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant hover:text-primary font-label text-label-lg">艺术展览</button>
+              <button role="tab" aria-selected="false" class="event-filter-tab px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant hover:text-primary font-label text-label-lg">亲子阅读</button>
+              <button role="tab" aria-selected="false" class="event-filter-tab px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant hover:text-primary font-label text-label-lg">数字素养</button>
+            </div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant tabular-nums">共 6 场开放报名中</span>
+          </div>
+
+          <div class="grid grid-cols-3 gap-6 items-stretch">
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded-md overflow-hidden flex flex-col justify-between">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDZWdlp8Wm0Lo08PzeAlFUf5YbkRgqIc0Yg3DdEDqBobIZWc8Z-mvFGLCAFqCDGGweGOgKwdZgFRxfLI1bXpov0qk7Ykgf4BZyy3Yjcb39Lcl5aPivDD9R6sRp0oounzKZdrv6F_lBffKKVlqZcBBggUpRxwtd-hXF5_ke3mG6jlkKIm9ulMBpYvJ51PmNOaPRkROBysXEXI-sv6sFiIMNBSvx50-MgoRhm-aKaaMx1aovFfANZozl3qRmp6szxV3dH" alt="浦江东望：近代上海舆图与地方文献展" class="w-full h-44 object-cover" data-stitch-original-src="43a4bc4314999f68===../../images/event_exhibition_scroll.jpg">
+                <div class="p-5 flex flex-col gap-2">
+                  <div class="flex items-center justify-between">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-secondary">特藏展览</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant tabular-nums">12月1日–12月30日</span>
+                  </div>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">浦江东望：上海舆图文献展</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">2层艺术展厅 · 每日 09:00–17:00</p>
+                </div>
+              </div>
+              <footer class="px-5 py-4 border-t border-outline-variant flex items-center justify-between">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">免预约入场</span>
+                <button type="button" class="book-event-btn px-4 py-2 rounded bg-surface-container-lowest text-primary border border-outline-variant hover:bg-surface-container-low">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">预约语音导览</span>
+                </button>
+              </footer>
+            </article>
+
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded-md overflow-hidden flex flex-col justify-between">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCQ3VDtLTy_Gdp8rmzwG80G7Nxm-ZDkYvOgsRqoSTY6pyMrvFoHLC02iUzbQaLWDaPrnpcSmOiVZaTjasjstpYPLxzJWHb6KoGHDKVVgGQVVgVnw7LzX5eQbRI8R_8m7H6aCXXJquvCU5wrY7iUu7J4mikuse92HlLDGKzideUdsdnO7ff7hQQwmPZ5ntrcmAI8TxwjemlGjF-B07DLuIS4MBaypfzogJiQE_ww0TEszCTUxUc-grn-DdlP6lGMjtM" alt="小书虫冬日绘本戏剧工坊" class="w-full h-44 object-cover" data-stitch-original-src="e187a0fb6990796a===../../images/event_children_reading.jpg">
+                <div class="p-5 flex flex-col gap-2">
+                  <div class="flex items-center justify-between">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-secondary">亲子阅读</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant tabular-nums">12月13日 10:00</span>
+                  </div>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">“小书虫”冬日绘本戏剧工坊</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">1层少儿图书馆 · 5–8岁亲子家庭</p>
+                </div>
+              </div>
+              <footer class="px-5 py-4 border-t border-outline-variant flex items-center justify-between">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-success tabular-nums">余票 6 组</span>
+                <button type="button" class="book-event-btn px-4 py-2 rounded bg-primary text-on-primary hover:bg-primary-container">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">预约席位</span>
+                </button>
+              </footer>
+            </article>
+
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded-md overflow-hidden flex flex-col justify-between">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB-6z-jHCa1sKURh1uUsJHoYV7dvr9_JwtRUXVbTQ0Rq0Js6juPTmnCr9UbcS5cQvWNMvnTWpLgo3nkZ8FCYUTKVzuYA4q_oq2Ou_nlIKgAb93h7h_7FHxx3GOL4JufX7DH4-jG3nJqFnUO9s0J7dvY2a1CoJM8D-dPZS5B_yHOCMB-jfvzRh_MHhhSM4yl9lg6eYnTVC14lK_V_UzP_ebhFEE617PFasI5O7qKYGkTMXGQK4Llnb2SFFZ8" alt="学术检索与人工智能科研工具工作坊" class="w-full h-44 object-cover" data-stitch-original-src="86a01a49d517c2f7===../../images/space_quiet_study.jpg">
+                <div class="p-5 flex flex-col gap-2">
+                  <div class="flex items-center justify-between">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-secondary">数字素养</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant tabular-nums">12月15日 18:30</span>
+                  </div>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">知网与外文期刊高效文献检索实务</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">4层数字研习室 · 需自备笔记本</p>
+                </div>
+              </div>
+              <footer class="px-5 py-4 border-t border-outline-variant flex items-center justify-between">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-success tabular-nums">余票 11 席</span>
+                <button type="button" class="book-event-btn px-4 py-2 rounded bg-primary text-on-primary hover:bg-primary-container">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">预约席位</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 共享页脚 -->
+    <footer class="bg-surface-container-lowest border-t border-outline-variant py-12">
+      <div class="max-w-[1200px] mx-auto px-page-margin grid grid-cols-12 gap-8">
+        <div class="col-span-5 flex flex-col gap-3">
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-primary">上海浦东图书馆</span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            地址：上海市浦东新区前程路88号（近地铁7号线锦绣路站）<br>
+            读者服务热线：021-38829588 · 电子邮箱：service@pdlib.sh.cn
+          </p>
+        </div>
+        <div class="col-span-4 flex flex-col gap-2">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">开放时间</span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant tabular-nums">
+            周二至周日：09:00–20:00（周一闭馆）<br>
+            少儿图书馆：09:00–18:00 · 24小时自助还书机全天开放
+          </p>
+        </div>
+        <div class="col-span-3 flex flex-col gap-2">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">常用入口</span>
+          <div class="flex flex-col gap-1.5">
+            <a href="../catalog-search/CatalogSearch.html" data-design-text-token="body-md" class="font-body text-body-md text-primary hover:underline">馆藏书目与数字检索</a>
+            <a href="../spaces/Spaces.html" data-design-text-token="body-md" class="font-body text-body-md text-primary hover:underline">座位预约与城市书房</a>
+            <a href="../reader-center/ReaderCenter.html" data-design-text-token="body-md" class="font-body text-body-md text-primary hover:underline">我的借阅与电子读者证</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+  <script>
+    document.querySelectorAll('.event-filter-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.event-filter-tab').forEach(t => {
+          t.setAttribute('aria-selected', 'false');
+          t.className = 'event-filter-tab px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant hover:text-primary font-label text-label-lg';
+        });
+        tab.setAttribute('aria-selected', 'true');
+        tab.className = 'event-filter-tab px-4 py-2 rounded-full bg-primary text-on-primary font-label text-label-lg';
+      });
+    });
+    document.querySelectorAll('.book-event-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        btn.querySelector('span').textContent = '已预约成功';
+        btn.className = 'book-event-btn px-4 py-2 rounded bg-success text-on-success';
+      });
+    });
+  </script>
+
+
+</body></html>

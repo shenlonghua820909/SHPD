@@ -1,0 +1,6 @@
+{
+  "name": "上海浦东图书馆",
+  "description": "上海浦东图书馆官方网站——提供馆藏书目与数字文献检索、文化活动与讲座预约、阅览座位与城市书房导览及电子读者证服务。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

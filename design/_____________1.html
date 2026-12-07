@@ -1,0 +1,497 @@
+<!DOCTYPE html><html lang="zh-CN"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>上海浦东图书馆 — 官方网站</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6b2474e15da1e582===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#072457',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#233B6E',
+        'on-primary-container': '#D9E2FF',
+        'secondary': '#7D5709',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFEED9',
+        'on-secondary-container': '#5F4100',
+        'accent': '#B5893B',
+        'tertiary': '#3C2000',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFDCBE',
+        'on-tertiary-container': '#4A2800',
+        'success': '#1E6B52',
+        'on-success': '#FFFFFF',
+        'success-container': '#D6F2E7',
+        'on-success-container': '#0E4231',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#FAF8FE',
+        'on-background': '#1A1B1F',
+        'surface': '#FAF8FE',
+        'surface-dim': '#DBD9DE',
+        'surface-bright': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F4F3F8',
+        'surface-container': '#EFEDF2',
+        'surface-container-high': '#E9E7EC',
+        'surface-container-highest': '#E3E2E7',
+        'on-surface': '#1A1B1F',
+        'surface-variant': '#E1E2ED',
+        'on-surface-variant': '#44464F',
+        'outline': '#757780',
+        'outline-variant': '#C5C6D1',
+        'inverse-surface': '#2F3034',
+        'inverse-on-surface': '#F2F0F5',
+        'inverse-primary': '#B0C6FF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '40px',
+      },
+      fontFamily: {
+        'display': ['"Noto Serif SC"', 'sans-serif'],
+        'headline': ['"Noto Serif SC"', 'sans-serif'],
+        'title': ['"Noto Sans SC"', 'sans-serif'],
+        'body': ['"Noto Sans SC"', 'sans-serif'],
+        'label': ['"Noto Sans SC"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;family=Noto+Sans+SC:wght@400;500;600&amp;family=Noto+Serif+SC:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- 顶部开馆状态条 -->
+    <div class="bg-surface-container-low border-b border-outline-variant">
+      <div class="max-w-[1200px] mx-auto px-page-margin py-2 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-2.5">
+          <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="今日开馆中" class="inline-block w-2.5 h-2.5 rounded-full bg-success"></span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface tabular-nums">今日开馆 09:00–20:00（周二至周日）</span>
+          <span class="text-outline-variant" aria-hidden="true">|</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">浦东新区前程路88号</span>
+        </div>
+        <div class="flex items-center gap-6">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant tabular-nums">当前在馆人数 <strong class="text-primary font-mono text-mono-md">1,842</strong> / 3,200</span>
+          <a href="../spaces/Spaces.html#guide" data-design-text-token="label-md" class="font-label text-label-md text-primary hover:underline">入馆须知与办证</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 主导航栏 -->
+    <header class="bg-surface-container-lowest border-b border-outline-variant sticky top-0 z-30">
+      <div class="max-w-[1200px] mx-auto px-page-margin h-20 flex items-center justify-between gap-8">
+        <a href="../home/Home.html" class="flex items-center gap-3 shrink-0">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect x="2" y="4" width="28" height="24" rx="2" stroke="#072457" stroke-width="2"></rect>
+            <line x1="10" y1="4" x2="10" y2="28" stroke="#072457" stroke-width="1.5"></line>
+            <line x1="22" y1="4" x2="22" y2="28" stroke="#072457" stroke-width="1.5"></line>
+            <path d="M13 22L16 12L19 22" stroke="#B5893B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-primary tracking-tight">上海浦东图书馆</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">浦东新区公共文化中心</span>
+          </div>
+        </a>
+
+        <nav aria-label="主导航" class="flex items-center gap-8 h-full">
+          <a href="../home/Home.html" aria-current="page" data-design-text-token="label-lg" class="font-label text-label-lg h-full inline-flex items-center border-b-2 border-primary text-primary">首页</a>
+          <a href="../catalog-search/CatalogSearch.html" data-design-text-token="label-lg" class="font-label text-label-lg h-full inline-flex items-center border-b-2 border-transparent text-on-surface-variant hover:text-primary transition-colors duration-state-change">馆藏与数字资源</a>
+          <a href="../events/Events.html" data-design-text-token="label-lg" class="font-label text-label-lg h-full inline-flex items-center border-b-2 border-transparent text-on-surface-variant hover:text-primary transition-colors duration-state-change">活动与讲座</a>
+          <a href="../spaces/Spaces.html" data-design-text-token="label-lg" class="font-label text-label-lg h-full inline-flex items-center border-b-2 border-transparent text-on-surface-variant hover:text-primary transition-colors duration-state-change">空间与分馆</a>
+          <a href="../reader-center/ReaderCenter.html" data-design-text-token="label-lg" class="font-label text-label-lg h-full inline-flex items-center border-b-2 border-transparent text-on-surface-variant hover:text-primary transition-colors duration-state-change">读者中心</a>
+        </nav>
+
+        <div class="flex items-center gap-3 shrink-0">
+          <a href="../reader-center/ReaderCenter.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-surface-container-lowest text-primary border border-outline-variant hover:bg-surface-container-low transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">qr_code_2</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">电子读者证</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- 刊物留白首屏：题语 + 统一检索 + 建筑“书山”大图 -->
+      <section class="bg-surface pt-12 pb-12 border-b border-outline-variant">
+        <div class="max-w-[1200px] mx-auto px-page-margin flex flex-col gap-10">
+          <div class="grid grid-cols-12 gap-8 items-end">
+            <div class="col-span-7 flex flex-col gap-4">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-secondary">城市书山 · 知识灯塔</span>
+              <h1 data-design-text-token="display-lg" class="font-display text-display-lg text-on-surface text-balance">
+                在万卷书山之间，遇见思想与城市的日常
+              </h1>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+                馆藏纸质文献逾四百万册，汇集海量数字学术数据库与全天候公共阅读空间，为每一位读者点亮静谧而丰盈的精神栖所。
+              </p>
+            </div>
+            <div class="col-span-5 flex flex-col gap-3 bg-surface-container-lowest border border-outline-variant rounded-md p-6">
+              <div class="flex items-center gap-4 border-b border-outline-variant pb-3" role="tablist" aria-label="检索范围">
+                <button type="button" role="tab" aria-selected="true" class="search-scope-tab font-label text-label-lg text-primary border-b-2 border-primary pb-1">纸质书目</button>
+                <button type="button" role="tab" aria-selected="false" class="search-scope-tab font-label text-label-lg text-on-surface-variant hover:text-primary pb-1">数字文献</button>
+                <button type="button" role="tab" aria-selected="false" class="search-scope-tab font-label text-label-lg text-on-surface-variant hover:text-primary pb-1">文化活动</button>
+                <button type="button" role="tab" aria-selected="false" class="search-scope-tab font-label text-label-lg text-on-surface-variant hover:text-primary pb-1">专题特藏</button>
+              </div>
+              <form action="../catalog-search/CatalogSearch.html" class="flex items-center gap-2 pt-1">
+                <div class="relative flex-1 flex items-center">
+                  <span aria-hidden="true" class="material-symbols-outlined absolute left-3 text-on-surface-variant text-title-lg">search</span>
+                  <input type="search" placeholder="输入书名、作者、ISBN 或索书号，如《繁花》" class="w-full pl-10 pr-3 py-2.5 rounded border border-outline-variant bg-surface text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary">
+                </div>
+                <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center px-5 py-2.5 rounded bg-primary text-on-primary hover:bg-primary-container transition-colors duration-state-change shrink-0">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">检索</span>
+                </button>
+              </form>
+              <div class="flex items-center gap-3 pt-1 flex-wrap">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">热门检索：</span>
+                <a href="../catalog-search/CatalogSearch.html" data-design-text-token="label-md" class="font-label text-label-md text-primary hover:underline">浦东开发开放史</a>
+                <a href="../catalog-search/CatalogSearch.html" data-design-text-token="label-md" class="font-label text-label-md text-primary hover:underline">江南建筑营造</a>
+                <a href="../catalog-search/CatalogSearch.html" data-design-text-token="label-md" class="font-label text-label-md text-primary hover:underline">人工智能通识</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 建筑“书山”主视觉摄影 + 快捷服务入口条 -->
+          <div class="relative rounded-md overflow-hidden border border-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDZKrJYrQp8Xa8T3hK4_npoHwI_s5a_InTPhlSama-DCUghOwXM7mAE70oEUE1DzFl1hqRGFxnoJ5HN1wlhjZojZSjiO2xAi8z_kShs-S5RkmHrTnfaCe8J0LW41tNQ-6h26S6OKXZMnDsN6IarjnijRLlVlznl9EQsofN3ccBgdUagicom0OyOoiPCdiiU95sakz5Y6T-x81GvU6EmEbaNLNE8VYOwMCDkxu0hDB3UMoUI6j7eKvOeZwBgYg" alt="上海浦东图书馆标志性书山阶梯阅览中庭" class="w-full h-[420px] object-cover" data-stitch-original-src="87b05f97ef0333a8===../../images/hero_pudong_shushan.jpg">
+            <div class="bg-surface-container-lowest border-t border-outline-variant grid grid-cols-4 divide-x divide-outline-variant">
+              <a href="../spaces/Spaces.html" class="p-5 flex items-center justify-between hover:bg-surface-container-low transition-colors duration-state-change">
+                <div class="flex items-center gap-3">
+                  <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">event_seat</span>
+                  <div class="flex flex-col">
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">座位与研习室预约</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-success tabular-nums">当前余座 1,358 席</span>
+                  </div>
+                </div>
+                <span class="material-symbols-outlined text-on-surface-variant text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="../catalog-search/CatalogSearch.html" class="p-5 flex items-center justify-between hover:bg-surface-container-low transition-colors duration-state-change">
+                <div class="flex items-center gap-3">
+                  <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">menu_book</span>
+                  <div class="flex flex-col">
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">数字浦图文献库</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">知网、万方、电子报刊免费读</span>
+                  </div>
+                </div>
+                <span class="material-symbols-outlined text-on-surface-variant text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="../reader-center/ReaderCenter.html" class="p-5 flex items-center justify-between hover:bg-surface-container-low transition-colors duration-state-change">
+                <div class="flex items-center gap-3">
+                  <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">autorenew</span>
+                  <div class="flex flex-col">
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">在线续借与预借</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">一卡通通借通还服务</span>
+                  </div>
+                </div>
+                <span class="material-symbols-outlined text-on-surface-variant text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="../events/Events.html" class="p-5 flex items-center justify-between hover:bg-surface-container-low transition-colors duration-state-change">
+                <div class="flex items-center gap-3">
+                  <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">theater_comedy</span>
+                  <div class="flex flex-col">
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">浦东文化讲坛</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-secondary tabular-nums">本周 6 场活动开放报名</span>
+                  </div>
+                </div>
+                <span class="material-symbols-outlined text-on-surface-variant text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 文化日历与重点活动 -->
+      <section class="py-section bg-surface-container-low border-b border-outline-variant">
+        <div class="max-w-[1200px] mx-auto px-page-margin flex flex-col gap-8">
+          <div class="flex items-end justify-between gap-4">
+            <div class="flex flex-col gap-1">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-secondary">近期文化日历</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">名家讲坛与专题展览</h2>
+            </div>
+            <a href="../events/Events.html" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center gap-1.5 px-3 py-2 rounded text-primary hover:bg-surface-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">查看全部活动日程</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-3 gap-6 items-stretch">
+            <!-- 活动卡片 1 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded-md overflow-hidden flex flex-col justify-between">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBoxVvEyylRVedMR3mszRsXXwM5W6brSVzJVabogYIrKfOZ7fmH8Z_AEmr50qRB7-xC70vPjMhAe-Y0T8YIscTCXqAl7clWnJq6JZfgP0D0QGM59sKNQq02LpUIIMmli9M6ufNKaay1c4OBzFnM0ozr95tQW0sQcU8bthaBmE5badYOgYB_q0htnaZL7WYwnNCqGbo3PjwUwk9dAi81Z2dLWO-OHdyHjmO-Vzl-gXPHHZmUwqP5hawLwBXBMw" alt="浦东图书馆一号报告厅文化讲坛现场" class="w-full h-48 object-cover" data-stitch-original-src="370e23e68cbea574===../../images/event_lecture_hall.jpg">
+                <div class="p-5 flex flex-col gap-2">
+                  <div class="flex items-center justify-between gap-2">
+                    <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md">名家讲坛</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant tabular-nums">12月12日 14:00</span>
+                  </div>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">江南刻书与海派藏书楼的百年流变</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">主讲：陈思远教授 · 1层一号报告厅</p>
+                </div>
+              </div>
+              <footer class="px-5 py-4 border-t border-outline-variant flex items-center justify-between gap-3">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-success tabular-nums">余票 18 席</span>
+                <a href="../events/Events.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-5 py-2.5 rounded bg-primary text-on-primary hover:bg-primary-container transition-colors duration-state-change shrink-0">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">预约席位</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- 活动卡片 2 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded-md overflow-hidden flex flex-col justify-between">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDZWdlp8Wm0Lo08PzeAlFUf5YbkRgqIc0Yg3DdEDqBobIZWc8Z-mvFGLCAFqCDGGweGOgKwdZgFRxfLI1bXpov0qk7Ykgf4BZyy3Yjcb39Lcl5aPivDD9R6sRp0oounzKZdrv6F_lBffKKVlqZcBBggUpRxwtd-hXF5_ke3mG6jlkKIm9ulMBpYvJ51PmNOaPRkROBysXEXI-sv6sFiIMNBSvx50-MgoRhm-aKaaMx1aovFfANZozl3qRmp6szxV3dH" alt="古籍善本与上海历史舆图专题展" class="w-full h-48 object-cover" data-stitch-original-src="43a4bc4314999f68===../../images/event_exhibition_scroll.jpg">
+                <div class="p-5 flex flex-col gap-2">
+                  <div class="flex items-center justify-between gap-2">
+                    <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md">特藏展览</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant tabular-nums">展至 12月30日</span>
+                  </div>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">浦江东望：上海舆图文献展</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">2层艺术展厅 · 免预约直接观展</p>
+                </div>
+              </div>
+              <footer class="px-5 py-4 border-t border-outline-variant flex items-center justify-between gap-3">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">免费开放观展</span>
+                <a href="../events/Events.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-4 py-2 rounded bg-surface-container-lowest text-primary border border-outline-variant hover:bg-surface-container-low transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">展览导览</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- 活动卡片 3 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded-md overflow-hidden flex flex-col justify-between">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCQ3VDtLTy_Gdp8rmzwG80G7Nxm-ZDkYvOgsRqoSTY6pyMrvFoHLC02iUzbQaLWDaPrnpcSmOiVZaTjasjstpYPLxzJWHb6KoGHDKVVgGQVVgVnw7LzX5eQbRI8R_8m7H6aCXXJquvCU5wrY7iUu7J4mikuse92HlLDGKzideUdsdnO7ff7hQQwmPZ5ntrcmAI8TxwjemlGjF-B07DLuIS4MBaypfzogJiQE_ww0TEszCTUxUc-grn-DdlP6lGMjtM" alt="浦东图书馆少儿馆亲子绘本共读空间" class="w-full h-48 object-cover" data-stitch-original-src="e187a0fb6990796a===../../images/event_children_reading.jpg">
+                <div class="p-5 flex flex-col gap-2">
+                  <div class="flex items-center justify-between gap-2">
+                    <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md">亲子阅读</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant tabular-nums">12月13日 10:00</span>
+                  </div>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">“小书虫”冬日绘本戏剧工坊</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">1层少儿图书馆 · 适合 5–8 岁亲子家庭</p>
+                </div>
+              </div>
+              <footer class="px-5 py-4 border-t border-outline-variant flex items-center justify-between gap-3">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-success tabular-nums">余票 6 组家庭</span>
+                <a href="../events/Events.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-5 py-2.5 rounded bg-primary text-on-primary hover:bg-primary-container transition-colors duration-state-change shrink-0">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">预约席位</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 书山荐读 + 数字资源双栏 -->
+      <section class="py-section bg-surface border-b border-outline-variant">
+        <div class="max-w-[1200px] mx-auto px-page-margin grid grid-cols-12 gap-10">
+          <!-- 左侧：馆员荐读新书 -->
+          <div class="col-span-7 flex flex-col gap-6">
+            <div class="flex items-end justify-between">
+              <div class="flex flex-col gap-1">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-secondary">十二月新书速递</span>
+                <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">书山荐读</h2>
+              </div>
+              <a href="../catalog-search/CatalogSearch.html" data-design-text-token="label-lg" class="font-label text-label-lg text-primary hover:underline">更多馆藏书单</a>
+            </div>
+
+            <div class="grid grid-cols-3 gap-5 items-stretch">
+              <a href="../catalog-search/CatalogSearch.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface-container-lowest border border-outline-variant rounded-md p-4 flex flex-col gap-3 hover:border-primary transition-colors duration-state-change">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBwJjAXse8zCgoTdrwcmQKcRHUi30DMZ6p5IC7HFNtT6QSY-lITHSAjk1rJEy4X8rEDY7qaWoNp9H70_8t060waL-yVfG8hhngT9H635rX8br_Ctu-EM3SxVt-FXPINJW9-f75vEc-PRc07LB_pQQl3XgnCheUwFZ6ncGC_fE9sM_uMRQme8fxIE444qTLkhFJdvefE0H3gWVxpmwEfd56T1ScbkS6TeI-thXI_15EDlQetmdcLyN89Ep3NhDQ" alt="《沪上烟云录》精装封面" class="w-full h-44 object-cover rounded-sm" data-stitch-original-src="231f444343ed6b4a===../../images/book_cover_shanghai.jpg">
+                <div class="flex flex-col gap-1">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">沪上烟云录</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">周致远 著</p>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary tabular-nums pt-1">K295.1 / 742</span>
+                </div>
+              </a>
+              <a href="../catalog-search/CatalogSearch.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface-container-lowest border border-outline-variant rounded-md p-4 flex flex-col gap-3 hover:border-primary transition-colors duration-state-change">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDJ8NSuv2WUGjN9Gq4kxl255n6UrFgmtx7ZHQ43V0UoYV6R-GOCuAR-FLD0qmPDavlK5tOvtXfTRf_5HH209h9ycyie6N8h78SUCsEcPz6JK4LKSNCLm-4FudM7ASqs0HPNNVO_M6TWKN7mR15veZ-MDmtMSr1w_SiMD9CGQEApe2wkxg6n8SBxHZ_KOAupK0B4oAPcL3Wyxy5n9Z186qZQYsyzAO7iZZkRpJWYfr6Y1Wj1CsLxzVYINJiYIzoS4aO3" alt="《大书柜与城市公共空间》精装封面" class="w-full h-44 object-cover rounded-sm" data-stitch-original-src="6425532c5e5303d8===../../images/book_cover_architecture.jpg">
+                <div class="flex flex-col gap-1">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">当代公共阅读建筑</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">林徽因建筑研究社 编</p>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary tabular-nums pt-1">TU242 / 318</span>
+                </div>
+              </a>
+              <a href="../catalog-search/CatalogSearch.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface-container-lowest border border-outline-variant rounded-md p-4 flex flex-col gap-3 hover:border-primary transition-colors duration-state-change">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDJVAZXKQiPEocVmAUwKiLseqk31X-feO4mHJuiEyMurEgIHHUYGVFcL1iwtPVxH8USctoEY826Sf7To2DExNl8pJJpHGHScWmKUd9atN7arc7NKofN8bZPZR50033gnV9C3G3f5bnKl0kAex8IqWf6OvjO3LlhqpEqXlVnjI5ExFnpKwjwmh_p5YO-6-rq9KW14GGmYM5x0MUDIsgxXhICQn1tqty7SGh0Oqr4t75PFmpZWE57omdtMUvy" alt="《东海潮涌：浦东志》精装封面" class="w-full h-44 object-cover rounded-sm" data-stitch-original-src="91ca6e3d1113be31===../../images/book_cover_history.jpg">
+                <div class="flex flex-col gap-1">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">东海潮涌：浦东简史</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">浦东地方志办公室</p>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary tabular-nums pt-1">K295.13 / 109</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- 右侧：数字浦图与地方特藏 -->
+          <div class="col-span-5 flex flex-col gap-6">
+            <div class="flex items-end justify-between">
+              <div class="flex flex-col gap-1">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-secondary">远程访问 · 持证免费</span>
+                <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">数字资源矩阵</h2>
+              </div>
+              <a href="../catalog-search/CatalogSearch.html" data-design-text-token="label-lg" class="font-label text-label-lg text-primary hover:underline">全部数据库</a>
+            </div>
+
+            <div class="flex flex-col gap-3">
+              <a href="../catalog-search/CatalogSearch.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface-container-lowest border border-outline-variant rounded-md p-4 flex items-center justify-between gap-4 hover:border-primary transition-colors duration-state-change">
+                <div class="flex flex-col gap-0.5">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">中国知网（CNKI）学术期刊库</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">覆盖人文社科、理工医药全文论文检索与下载</p>
+                </div>
+                <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="../catalog-search/CatalogSearch.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface-container-lowest border border-outline-variant rounded-md p-4 flex items-center justify-between gap-4 hover:border-primary transition-colors duration-state-change">
+                <div class="flex flex-col gap-0.5">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">浦东地方文献与开发开放影像库</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">馆藏独家历史照片、口述史音频及方志全文</p>
+                </div>
+                <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="../catalog-search/CatalogSearch.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface-container-lowest border border-outline-variant rounded-md p-4 flex items-center justify-between gap-4 hover:border-primary transition-colors duration-state-change">
+                <div class="flex flex-col gap-0.5">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">掌上书房 · 电子图书与有声听书</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">十万余册正版电子书，支持读者证随时随地借阅</p>
+                </div>
+                <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 馆舍地标与城市书房分馆导览 -->
+      <section class="py-section bg-surface-container-low">
+        <div class="max-w-[1200px] mx-auto px-page-margin grid grid-cols-12 gap-10 items-center">
+          <div class="col-span-6 rounded-md overflow-hidden border border-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrACKRkwOZuRkkRGGs6PvzB_dRVbsyuhljFdWVM6LagcFyimNzAKckZAm9huHqBNslflV5LamS78EYVwhU6LAzfNJ3eww_PsFXSx13XmSUr9atG8X5mcbmu_HknDwSmG67pAu0N3aaQTTrNsfGfgaHILmjMTtZyAM38-5U-k_XGnPQJ3W5l1S7YRvHVBxAahFA41qRVu1RNDY73zdd14_0649bsr_zURzhrYR6_4zt6xwkC6L-DhX7qQZBoP9I7R" alt="上海浦东图书馆大书柜建筑外景" class="w-full h-80 object-cover" data-stitch-original-src="29ec30cd819956a2===../../images/exterior_big_bookcase.jpg">
+          </div>
+          <div class="col-span-6 flex flex-col gap-5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-secondary">馆舍建筑与分馆网络</span>
+            <h2 data-design-text-token="display-md" class="font-display text-display-md text-on-surface">从前程路“大书柜”到家门口的城市书房</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">
+              浦东图书馆总馆建筑面积逾六万平方米，六层空间各具主题。同时联动全区 36 家街镇分馆与陆家嘴、张江、世博等城市书房，实现“一卡通行、通借通还”。
+            </p>
+            <div class="grid grid-cols-3 gap-4 pt-2">
+              <div class="bg-surface-container-lowest border border-outline-variant rounded p-4 flex flex-col gap-1">
+                <span data-design-text-token="headline-md" class="font-headline text-headline-md text-primary tabular-nums">420万+</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">馆藏纸质文献（册）</span>
+              </div>
+              <div class="bg-surface-container-lowest border border-outline-variant rounded p-4 flex flex-col gap-1">
+                <span data-design-text-token="headline-md" class="font-headline text-headline-md text-primary tabular-nums">3,200</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">总馆阅览座席</span>
+              </div>
+              <div class="bg-surface-container-lowest border border-outline-variant rounded p-4 flex flex-col gap-1">
+                <span data-design-text-token="headline-md" class="font-headline text-headline-md text-primary tabular-nums">36 家</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">街镇分馆与城市书房</span>
+              </div>
+            </div>
+            <div class="pt-2">
+              <a href="../spaces/Spaces.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-primary text-on-primary hover:bg-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">查看楼层导览与分馆地图</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 共享页脚 -->
+    <footer class="bg-surface-container-lowest border-t border-outline-variant py-12">
+      <div class="max-w-[1200px] mx-auto px-page-margin grid grid-cols-12 gap-8">
+        <div class="col-span-5 flex flex-col gap-3">
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-primary">上海浦东图书馆</span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            地址：上海市浦东新区前程路88号（近地铁7号线锦绣路站）<br>
+            读者服务热线：021-38829588 · 电子邮箱：service@pdlib.sh.cn
+          </p>
+        </div>
+        <div class="col-span-4 flex flex-col gap-2">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">开放时间</span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant tabular-nums">
+            周二至周日：09:00–20:00（周一闭馆）<br>
+            少儿图书馆：09:00–18:00 · 24小时自助还书机全天开放
+          </p>
+        </div>
+        <div class="col-span-3 flex flex-col gap-2">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">常用入口</span>
+          <div class="flex flex-col gap-1.5">
+            <a href="../catalog-search/CatalogSearch.html" data-design-text-token="body-md" class="font-body text-body-md text-primary hover:underline">馆藏书目与数字检索</a>
+            <a href="../spaces/Spaces.html" data-design-text-token="body-md" class="font-body text-body-md text-primary hover:underline">座位预约与城市书房</a>
+            <a href="../reader-center/ReaderCenter.html" data-design-text-token="body-md" class="font-body text-body-md text-primary hover:underline">我的借阅与电子读者证</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+  <script>
+    document.querySelectorAll('.search-scope-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.search-scope-tab').forEach(t => {
+          t.setAttribute('aria-selected', 'false');
+          t.className = 'search-scope-tab font-label text-label-lg text-on-surface-variant hover:text-primary pb-1';
+        });
+        tab.setAttribute('aria-selected', 'true');
+        tab.className = 'search-scope-tab font-label text-label-lg text-primary border-b-2 border-primary pb-1';
+      });
+    });
+  </script>
+
+
+</body></html>
